@@ -1,5 +1,5 @@
 ## Project's Members 👥 ## 
-Coral Bahofrker
-Yehuda Shmulevitch
-Saeed Asalee
-Natan Protector
+### Coral Bahofrker ### 
+### Yehuda Shmulevitch ### 
+### Saeed Asalee ### 
+### Natan Protector ### 
