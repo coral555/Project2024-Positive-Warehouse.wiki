@@ -1,7 +1,7 @@
 ## **Name: Login** ## 
-### **Brief Description:** 
+**Brief Description:** 
 Display a prompt for the user to input the manager password and username. Display an error message if the input is wrong. Access the the management interface if the input is correct
-### **Actors:** 
+**Actors:** 
 Manager, DataBase
 ### **Pre-conditions:** 
 The Manager has navigated to the login display.
@@ -18,3 +18,5 @@ a. Prompt the user with a message saying the password or the username are incorr
 b. Return to step 1 in the basic flow
 ### **Post Conditions:** 
 The manager is logged in and is viewing the management interface home page.
+
+
