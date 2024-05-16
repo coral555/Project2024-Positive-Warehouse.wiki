@@ -13,4 +13,4 @@
 Incorrect username or password.
 a. Prompt the user with a message saying the password or the username are incorrect.
 b. Return to step 1 in the basic flow
-### **Post Conditions:** ###  The manager is logged in and is viewing the management interface home page.
+### **Post Conditions:** The manager is logged in and is viewing the management interface home page.
