@@ -1,5 +1,6 @@
 ## **Name: Login** ## 
-### **Brief Description:** Display a prompt for the user to input the manager password and username. Display an error message if the input is wrong. Access the the management interface if the input is correct
+### **Brief Description:** 
+Display a prompt for the user to input the manager password and username. Display an error message if the input is wrong. Access the the management interface if the input is correct
 ### **Actors:** 
 Manager, DataBase
 ### **Pre-conditions:** 
