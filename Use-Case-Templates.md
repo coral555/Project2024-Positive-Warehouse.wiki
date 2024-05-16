@@ -1,6 +1,6 @@
 ## **Name: Login** ## 
-### **Brief Description:** ###  Display a prompt for the user to input the manager password and username. Display an error message if the input is wrong. Access the the management interface if the input is correct
-### **Actors:** ###  Manager, DataBase
+### **Brief Description:** Display a prompt for the user to input the manager password and username. Display an error message if the input is wrong. Access the the management interface if the input is correct
+### **Actors:** Manager, DataBase
 ### **Pre-conditions:** The Manager has navigated to the login display.
 ### **Basic Flow:** 
 1. A page is displayed with a prompt requesting an input for the manager username and password.
