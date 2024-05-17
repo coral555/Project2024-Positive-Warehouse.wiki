@@ -16,12 +16,11 @@
 
 
 ## Non-Functional Requirements ## 
+1. The colors of the website should match the logo of the association.
+2. The website should contain the association's logo.
+3. Support for 50 users at the same time..
+4. Sending order confirmation SMS within 3 seconds.
+5. Website loading time - 3 seconds.
+6. Easy to maintain system - the manager will have a user manual.
+7. Error messages in all screens would be in Hebrew
 
-
-
-
-
-
-1. The website shall be accessible on multiple devices such as desktops, laptops, tablets, and mobile phones.
-2. The colors of the website should match the logo of the association.
-3. The website should be suitable for the use of several hundred users.
