@@ -6,5 +6,6 @@ Danny Kalman, a volunteer paramedic and former police officer, established a len
 ## **The Project's Target** 🎯 ## 
 A system for managing inventory and orders in the warehouse - entering data and products, managing inventory, managing orders and donations.
 
-![PHOTO-2024-05-16-22-41-18](https://github.com/coral555/Project-2024---Positive-Warehouse/assets/23012302/4d7d1736-df60-456b-82c6-d84848bc5a4f)
+![logo](https://github.com/coral555/Project2024-Positive-Warehouse/assets/23012302/7bba5427-85fb-4d5e-aaf7-d455601a4ae2)
+
 
