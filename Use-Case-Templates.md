@@ -348,26 +348,26 @@ Not enough Quantity from the selected product: If the specified quantity of the 
 7. System validates the order and personal details.
 8. System updates the orders queue and inventory for the specified item type and amount.
 9. If the item is a projector or Bidurit, the system initiates a payment of 50 shekels (each) - move to the payment page.
-10. System sends an SMS confirmation to the borrower with borrowing details and return date.
+10. System sends a mail confirmation to the borrower with borrowing details and return date.
 
 **Alternate Flows:** X
 
 **Exception Flows:**
 Personal Details Validation Failure: If the personal details provided by the borrower are invalid, the system notifies the borrower and prompts for correct details.
-SMS Notification Failure:  If the SMS notification fails to send, the system logs the failure and continues processing the order.
+Mail Notification Failure: If the mail notification fails to send, the system logs the failure and continues processing the order.
 Display message when the order is placed successfully.
 
 **Post Conditions:**
 1. Order is placed successfully.
 2. Orders queue and inventory are updated for the specified item type and amount.
-3. SMS confirmation is sent to the borrower
+3. Mail confirmation is sent to the borrower
 
 
 
 
 ## Use Case Name: Edit Order ## 
 
-**Brief Description:** This use case describes the process of the site owner(manager) editing a borrower's order, including sending SMS information to the borrower, updating the orders queue, and updating the inventory.
+**Brief Description:** This use case describes the process of the site owner(manager) editing a borrower's order, including sending mail information to the borrower, updating the orders queue, and updating the inventory.
 
 **Actors:** Manager, User, Database
 
@@ -383,7 +383,7 @@ Display message when the order is placed successfully.
 5. If the order cannot be edited (e.g., item is already taken at the specified date, not enough stock, item type does not exist) or order has already been picked up by borrower, system notifies the site owner .
 6. Site owner edits the order details (e.g., changes item type, amount, or borrowing date).
 7. System updates the orders queue and inventory for the edited order.
-8. System sends an SMS confirmation to the borrower with the updated borrowing details.
+8. System sends an mail confirmation to the borrower with the updated borrowing details.
 
 **Alternate Flows:** X
 
@@ -395,7 +395,7 @@ if the order cannot be edited due to a lack of item in stock or order has alread
 **Post Conditions:**
 1. Order is edited successfully.
 2. Orders queue and inventory are updated for the edited order.
-3. SMS confirmation is sent to the borrower.
+3. Mail confirmation is sent to the borrower.
 
 
 
@@ -435,7 +435,7 @@ if the order cannot be edited due to a lack of item in stock or order has alread
 1. The user’s order has successfully been canceled.
 2. The system database reflects the canceled status of the order.
 3. Any relevant inventory or queue information is updated accordingly.
-4. The user gets an SMS for canceling his order.
+4. The user gets an mail for canceling his order.
 
 
 ## Use Case Name: Payment With PayBox ## 
@@ -458,7 +458,7 @@ The system is integrated with PayBox for payment processing.
 6. PayBox communicates the payment status (success or failure) back to the system.
 7. The system updates the order status in the database based on the payment status received from PayBox.
 8. If the payment is successful, the system generates an invoice for the user's records.
-9. The system sends a confirmation SMS to the user with details of the transaction and the purchased items/services.
+9. The system sends a confirmation mail to the user with details of the transaction and the purchased items/services.
 
 **Alternate Flows:** X
 
@@ -466,7 +466,7 @@ The system is integrated with PayBox for payment processing.
 1. Payment Failure:
    a. If the payment fails (e.g., insufficient funds, declined transaction), PayBox communicates the failure status to the system.
    b. The system displays an error message to the user indicating the payment failure and prompts the user to try again or use a different payment method.
-2. If the payment is successful, an SMS will be sended to the client.
+2. If the payment is successful, a mail will be sended to the client.
 
 **Post Conditions:**
 1. The user has successfully completed the payment process through PayBox.
