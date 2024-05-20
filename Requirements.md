@@ -5,7 +5,7 @@
 4. The web application will support Windows, Mac, and Android.
 5. The system will inform the manager if the customer has not returned the products he borrowed.
 6. The system will allow users to add/remove/update their order.
-7. The system will send a verification message to the manager and the customer about each new order.
+7. The system will send a verification message to the customer the order he placed.
 8. The system will allow customers to check if any product is available on the requested date.
 9. The system will allow the customer to place an order.
 10. The system will display current inventory for each selected product.
@@ -19,7 +19,7 @@
 1. The colors of the website should match the logo of the association.
 2. The website should contain the association's logo.
 3. Support for 50 users at the same time..
-4. Sending order confirmation SMS within 3 seconds.
+4. Sending order confirmation mail within 3 seconds.
 5. Website loading time - 3 seconds.
 6. Easy to maintain system - the manager will have a user manual.
 7. Error messages in all screens would be in Hebrew
