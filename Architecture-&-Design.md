@@ -1,3 +1,4 @@
 ## High Level Architecture Diagram ## 
 
-![Diagram with Paybox drawio](https://github.com/coral555/Project2024-Positive-Warehouse/assets/23012302/7ac34d23-0f44-4c86-9dde-e61d1fcf5c84)
+
+![Architecture Diagram drawio](https://github.com/coral555/Project2024-Positive-Warehouse/assets/23012302/f2692a12-3ee1-4d95-901c-2675c61108e1)
