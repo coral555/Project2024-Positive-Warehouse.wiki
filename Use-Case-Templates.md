@@ -1,6 +1,6 @@
 ## **Use Case Name: Login** ## 
 **Brief Description:** 
-Display a prompt for the user to input the manager password and username. Display an error message if the input is wrong. Access the the management interface if the input is correct
+Display a prompt for the manager to input his password and username. Display an error message if the input is wrong. Access the management interface if the input is correct.
 
 **Actors:** 
 Manager, DataBase
@@ -10,16 +10,16 @@ The Manager has navigated to the login display.
 
 **Basic Flow:** 
 1. A page is displayed with a prompt requesting an input for the manager username and password.
-2. The user inputs the password, username and clicks the login button
-3. The login request is then sent to the DataBase.
+2. The manager inputs the password, username and clicks the login button
+3. The login request is then sent to the server for authentication.
 4. Manager login confirmed.
-5. page gets transferred to management interface page.
+5. Page gets transferred to management interface page.
 
 **Alternate Flows:** X
 
 **Exception Flows:**  
 Incorrect username or password.
-a. Prompt the user with a message saying the password or the username are incorrect.
+a. Prompt the manager with a message saying the password or the username are incorrect.
 b. Return to step 1 in the basic flow
 
 **Post Conditions:** 
@@ -29,7 +29,7 @@ The manager is logged in and is viewing the management interface home page.
 ## Use Case Name: View Orders ## 
 
 **Brief Description:** 
-Allows the manager to view borrow orders associated with the warehouse.
+Allows the manager to view the orders associated with the warehouse.
 
 **Actors:** 
 Manager, DataBase
@@ -38,54 +38,49 @@ Manager, DataBase
 The Manager is logged into the system.
 
 **Basic Flow:** 
- 1. The manager navigates to the "View Orders" section of the management interface.
-2. The system retrieves the current borrow orders data from the database.
-3. The system displays the borrow orders in chronological order, showing relevant details such as order ID, item name, borrower information, order date, and status.
-4. The manager may search for a specific order by entering order details such as order ID, item name, borrower information, or order date.
+1. The manager navigates to the "View Orders" section of the management interface.
+2. The system retrieves the current orders data from the database.
+3. The system displays the borrow orders in chronological order, showing relevant details such as order ID, products & quantity, client's information, order date, and status.
+4. The manager may search for a specific order by entering order details such as order ID, product name, client's information, status or order date.
 
 **Alternate Flows:** X
 
 **Exception Flows:** 
-If there are no borrow orders available: 
-The system displays a message indicating that there are no borrow orders currently.
+If there are no orders available: 
+The system displays a message indicating that there are no orders currently.
 
 **Post Conditions:** 
-The manager has successfully viewed the borrow orders.
+The manager has successfully viewed the orders.
 
 
 
 ## Use Case Name: View Inventory ## 
 
 **Brief Description:** 
-Allows the manager to view the current inventory items and allows users to view the inventory from the public page.
+Allows the manager to view the current inventory about each product.
 
 **Actors:**
 Manager, Database
 
 **Pre-conditions:** 
-- For the Manager: The manager is logged into the system.
-- For the User: The user accesses the public page of the website.
+The manager is logged into the system.
 
 **Basic Flow:**  
-1a. Manager: The manager navigates to the "View Inventory" section of the management interface.
-1b. User: The user navigates to the “View Inventory” section and the public page.
-2a.
-   b. The system retrieves the current inventory data from the database.
-   c. The system displays the inventory items along with relevant details such as item name,	quantity, kosher status..
-3. The user and the manager may choose to:
-   	i. View more information about a specific inventory item such as a description and photos.
-      ii. Search for a particular item within the inventory.
-      Iii. The manager may choose to edit the item.
+1. The manager navigates to the "View Inventory" section of the management interface.
+2. a. The system retrieves the current inventory data from the database.
+   b. The system displays the inventory products along with relevant details such as product name, quantity, category.
+3. The manager may choose to:
+   i. View more information about a specific inventory product such as a description and photos.
+   ii. Search for a particular product in the inventory.
+
 
 **Alternate Flows:** X
 
 **Exception Flows:**
-If there are no inventory items available:
-   i. The system displays a message indicating that the inventory is currently empty.
-   ii. The manager or user may choose to return to the dashboard or to the public page.
+If there are no inventory products available: The system displays a message indicating that the inventory is currently empty.
 
 **Post Conditions:**
-The manager\ User has successfully viewed the inventory.
+The manager has successfully viewed the inventory.
 
 
 ## Use Case Name: Add Product ## 
@@ -102,7 +97,7 @@ Manager, Database.
 
 **Basic Flow:**
 1. The manager accesses the product management interface within the system.
-2. The system presents a form or interface for entering product details, including name, description, quantity, category, product picture, dairy or meat and any other relevant information.
+2. The system presents a form or interface for entering product details, including name, description, quantity, category, product picture and any other relevant information.
 3. The manager fills out the required fields and provides accurate product information.
 4. The manager uploads any associated images or files related to the product, if applicable.
 5. The manager submits the product information to the system.
@@ -116,16 +111,12 @@ Manager, Database.
 1. If the manager attempts to add a product with incomplete or invalid information:
    a. The system displays error messages indicating the missing or incorrect fields.
    b. The manager is prompted to correct the errors and resubmit the product information.
-2. If there are connectivity issues or database errors during the product addition process:
-   a. The system displays an error message indicating the issue.
-   b. The manager may be prompted to try again later or contact technical support for assistance.
-3. The system displays error when the product already exists in the system.
-4.display message when the product has been successfully added.
+2. The system displays error when the product already exists in the system.
+3. Display message when the product has been successfully added.
 
 **Post Conditions:**
-1. The new product has been successfully added to the system's database.
-2. The system database reflects the addition of the new product, including all relevant product details and identifiers.
-3. The manager may proceed to manage or update the newly added product as needed.
+The new product has been successfully added to the system's database & the inventory is updated.
+
 
 ## Use Case Name: Remove Product ## 
 
@@ -135,7 +126,7 @@ Manager, Database.
 
 **Pre-conditions:** 
 1. The manager is authenticated, logged-in and has access rights to add products to the system.
-2. The system's database is accessible and ready to receive new product information.
+2. The system's database is accessible.
 3. The product exists in the system.
 
 **Basic Flow:**
@@ -145,25 +136,21 @@ Manager, Database.
 4. The system prompts the manager to confirm the removal of the selected product.
 5. The manager confirms the removal of the product.
 6. The system updates the database to remove the selected product.
-7. Any associated data or references to the removed product are also updated or deleted as necessary.
+7. Any associated data or references to the removed product are also deleted as necessary.
 
 **Alternate Flows:** X
 
 **Exception Flows:**
 1. If the manager attempts to remove a product that does not exist in the system:
 The system displays an error message indicating that the product doesn’t exist.
-2. If there are connectivity issues or database errors during the product removal process:
-   a. The system displays an error message indicating the issue.
-   b. The manager may be prompted to try again later or contact technical support for assistance.
-3. display message when the product has been successfully removed.
+2. display message when the product has been successfully removed.
 
 **Post Conditions:**
 1. The selected product has been successfully removed from the system's database.
-2. Any associated data or references to the removed product have been appropriately updated (inventory) or deleted.
-3. The system database reflects the removal of the product, and it is no longer available for management or display.
+2. Any associated data or references to the removed product have been appropriately deleted.
 
 
-## Use Case Name: Update Inventory ## 
+## Use Case Name: Edit Product ## 
 
 **Brief Description:** This use case describes the process of updating the inventory of products in the system's database.
 
@@ -201,98 +188,94 @@ The system displays an error message indicating that the product doesn’t exist
 3. The system database reflects the changes to the inventory, and it is now up-to-date.
 
 
-## Use Case Name: Find Product ## 
+## Use Case Name: Search Product ## 
 
-**Brief Description:** This use case describes the process of a borrower finding a product to borrow, including verifying the product's availability.
+**Brief Description:** This use case describes the process of a client searching a product, including verifying the product's availability.
 
 **Actors:** Manager, User, Database
 
-**Pre-conditions:** product have to be exists
+**Pre-conditions:** product has to be exists.
 
 **Basic Flow:** 
-1. Borrower searches for a product by entering keywords or selecting categories.
+1. client searches for a product by entering keywords or selecting categories.
 2. System displays a list of products matching the search criteria.
-3. Borrower selects an item from the list.
+3. client selects a product from the list.
 4. System verifies the availability of the selected product:
 5. If the product is available, the flow continues.
-6. If the product is not available, the system notifies the borrower.
-7. System displays details of the selected product, including available quantity, borrowing rules, and any additional information.
-8. Borrower decides whether to add the product to their order.
+6. If the product is not available, the system notifies the client.
+7. System displays details of the selected product, including available quantity, description, and any additional information.
 
 **Alternate Flows:** X
 
-**Exception Flows:** If the selected product is not available, the system notifies the borrower.
+**Exception Flows:** If the selected product is not available, the system notifies the client.
 
-**Post Conditions:** User has found an product.
+**Post Conditions:** User has found a product.
 
 
 
 ## Use Case Name: View Product ## 
 
-**Brief Description:** describes the process of a user viewing details about an product in the system.
+**Brief Description:** describes the process of a client viewing details about a product in the system.
 
 **Actors:** Manager, User, Database
 
 **Pre-conditions:** The product exists in the system's database.
 
 **Basic Flow:**
-1. The user navigates to the product viewing page.
+1. The client navigates to the product viewing page.
 2. The system retrieves the details of the product from the database.
 3. The system displays the product details to the user, including its name, description, availability, and any other relevant information.
 4. The user reviews the product details.
-5. The user may choose to take further actions, such as renting the product or adding it to a wishlist.
 
 **Alternate Flows:** X
 
 **Exception Flows:** X
 
-**Post Conditions:** The user has successfully viewed the details of the product.
+**Post Conditions:** The client has successfully viewed the details of the product.
 
 
 
 ## Use Case Name: Create Order ## 
 
-**Brief Description:** This use case describes the process of a borrower creating a new order to borrow an item from the storage site, including providing valid data and borrowing for a maximum of two days.
+**Brief Description:** This use case describes the process of a client creating a new order to place, including providing valid data and borrowing for a maximum of two days.
 
 **Actors:** Manager, User, Database
 
 **Pre-conditions:**
-1. valid data
-2. two days maximum
+The client has navigated to the create order section. 
 
 **Basic Flow:**
-1. Borrower specifies the borrowing date and time, ensuring that the return date is within two days from the borrowing date.
+1. client specifies the borrowing date and time, ensuring that the return date is within two days from the borrowing date.
 2. System validates borrowing date and time:
-3. If any of the data is invalid, the system notifies the borrower and the use case ends.
-4. If the return date is more than two days from the borrowing date, the system notifies the borrower and the use case ends.
-5. If all data is valid, the flow continues.
+3. If any of the data is invalid, the system notifies the client.
+4. If the return date is more than two days from the selected date, the system notifies the client.
 
 **Alternate Flows:** X
 
 **Exception Flows:** Data Validation Failure:
-1. If any of the data provided by the borrower is invalid, the system notifies the borrower and the use case ends.
-2. If the return date is more than two days from the borrowing date, the system notifies the borrower and the use case ends.
+1. If any of the data provided by the client is invalid, the system notifies the client.
+2. If the return date is more than two days from the selected date, the system notifies the client.
 
 **Post Conditions:** Order is created successfully.
 
 
 ## Use Case Name: Add Product To Order ## 
 
-**Brief Description:** This use case describes the process of a borrower adding an product to their order, including displaying the available quantity in stock and ensuring the product quantity is available for the selected date.
+**Brief Description:** This use case describes the process of a client adding a product to their order, including displaying the available quantity in stock and ensuring the product quantity is available for the selected date.
 
 **Actors:** Manager, User, Database
 
-**Pre-conditions:** Borrower has started creating an order.
+**Pre-conditions:** client has started creating an order.
 
 **Basic Flow:**
-1. Borrower views the available products for borrowing.
-2. Borrower selects an product type.
-3. System displays the available quantity of the selected product type in stock.
-4. Borrower specifies the amount to borrow.
+1. client views the available products for borrowing.
+2. client selects a product.
+3. System displays the available information + quantity of the selected product.
+4. client specifies the amount to borrow.
 5. System checks if the specified quantity is available for the selected date:
-6. If the specified quantity is not available for the selected date, system notifies the borrower and the use case ends.
-7. If the specified quantity is available, the flow continues.
-8. Borrower confirms adding the product to the order.
+6. If the specified quantity is not available for the selected date, system notifies the client.
+7. If the specified quantity is available.
+8. client adding the product to the order.
 
 **Alternate Flows:** X
 
@@ -302,100 +285,93 @@ Not enough Quantity from the selected product: If the specified quantity of the 
 
 **Post Conditions:**
 1. product is added to the order.
-2. Orders queue and inventory are updated for the added product .
-
 
 
 ## Use Case Name: Remove Product From Order ## 
 
-**Brief Description:** This use case describes the process of a borrower removing an item from their order before confirming it.
+**Brief Description:** This use case describes the process of a client removing a product from their order before confirming it.
 
 **Actors:** Manager, User, Database
 
-**Pre-conditions:** Borrower has started creating an order & Borrower has items in their order.
+**Pre-conditions:** client has started creating an order & client has products in their order.
 
 **Basic Flow:**
-1. Borrower views his current order.
-2. Borrower selects an item to remove and its quantity.
-3. System validates the item selection:
-4. If legal quantity, the flow continues.
-5. If not, the system notifies the borrower.
-6. Borrower confirms the removal of the item.
+1. client views his current order.
+2. client selects a product to remove and its quantity.
+3. System validates the product selection:
+4. If legal quantity, the flows continue.
+5. If not, the system notifies the client.
 
 **Alternate Flows:** X
 
-**Exception Flows:** If the borrower selected an illegal quantity to remove, the system notifies the borrower.
+**Exception Flows:** If the client selected an illegal quantity to remove, the system notifies the client .
 
-**Post Conditions:** Item is removed from the order.
+**Post Conditions:** product is removed from the order.
 
 
 
 ## Use Case Name: Place Order ## 
 
-**Brief Description:** This use case describes the process of a borrower placing an order to borrow an item (or items) from the storage site, including providing personal details.
+**Brief Description:** This use case describes the process of a client placing an order from the storage site, including providing personal details.
 
 **Actors:** Manager, User, Database
 
-**Pre-conditions:** Borrower has started creating an order & Borrower has items in their order & Borrower has selected an item type and specified the amount to borrow.
+**Pre-conditions:** client has started creating an order & client has products in their order.
 
 **Basic Flow:**
-1. Borrower selects an item type and specifies the amount to borrow.
-2.  Borrower fills/provides personal details including name, phone number, address and notes(when come to pick up the items he ordered).
-3.  System validates the item type and amount entered by the borrower:
-4.  If the item type or amount is invalid (i.e., does not exist in the inventory), system will not let him to enter it
-5. If the item type and amount are valid, the flow continues.
-6. Borrower confirms the order.
-7. System validates the order and personal details.
-8. System updates the orders queue and inventory for the specified item type and amount.
-9. If the item is a projector or Bidurit, the system initiates a payment of 50 shekels (each) - move to the payment page.
-10. System sends a mail confirmation to the borrower with borrowing details and return date.
+1. client fills/provides personal details including name, phone number, address, mail and notes(when come to pick up the products he ordered).
+2. client confirms the order.
+3. System validates the order and personal details.
+4. If the product is a projector or Bidurit, the system initiates a payment of 50 shekels (each) - move to the payment page.
+5. System updates the orders queue and inventory for the specified product type and amount.
+6. System sends a mail confirmation to the client with borrowing details and return date.
 
 **Alternate Flows:** X
 
 **Exception Flows:**
-Personal Details Validation Failure: If the personal details provided by the borrower are invalid, the system notifies the borrower and prompts for correct details.
+Personal Details Validation Failure: If the personal details provided by the client are invalid, the system notifies the client and prompts for correct details.
 Mail Notification Failure: If the mail notification fails to send, the system logs the failure and continues processing the order.
 Display message when the order is placed successfully.
 
 **Post Conditions:**
 1. Order is placed successfully.
-2. Orders queue and inventory are updated for the specified item type and amount.
-3. Mail confirmation is sent to the borrower
+2. Orders queue and inventory are updated for the specified product type and amount.
+3. Mail confirmation is sent to the client .
 
 
 
 
 ## Use Case Name: Edit Order ## 
 
-**Brief Description:** This use case describes the process of the site owner(manager) editing a borrower's order, including sending mail information to the borrower, updating the orders queue, and updating the inventory.
+**Brief Description:** This use case describes the process of the manager editing a client's order, including sending mail information to the client, updating the orders queue, and updating the inventory.
 
 **Actors:** Manager, User, Database
 
 **Pre-conditions:**
 1. Manager is authenticated and logged in.
-2. Borrower has placed an order.
+2. client has placed an order.
 
 **Basic Flow:**
-1. Site owner accesses the list of orders.
-2. Site owner selects a borrower's order to edit.
+1. Manager accesses the list of orders.
+2. Manager selects a client's order to edit.
 3. System validates the order details:
 4. If the order is valid and can be edited, the flow continues.
-5. If the order cannot be edited (e.g., item is already taken at the specified date, not enough stock, item type does not exist) or order has already been picked up by borrower, system notifies the site owner .
-6. Site owner edits the order details (e.g., changes item type, amount, or borrowing date).
+5. If the order cannot be edited (e.g., product is already taken at the specified date, not enough stock, product type does not exist) or order has already been picked up by the client, system notifies the Manager.
+6. Manager edits the order details (e.g., changes product type, amount, or borrowing date).
 7. System updates the orders queue and inventory for the edited order.
-8. System sends an mail confirmation to the borrower with the updated borrowing details.
+8. System sends an mail confirmation to the client with the updated borrowing details.
 
 **Alternate Flows:** X
 
 **Exception Flows:** 
-Order Validation Failure: If the order cannot be edited due to invalid details or item is already taken on this date, the system notifies the site owner.
+Order Validation Failure: If the order cannot be edited due to invalid details or product is already taken on this date, the system notifies the manager.
 display error if order doesn’t exist.
-if the order cannot be edited due to a lack of item in stock or order has already been picked up by the borrower, the system notifies the site owner.
+if the order cannot be edited due to a lack of product in stock or order has already been picked up by the client, the system notifies the manager.
 
 **Post Conditions:**
 1. Order is edited successfully.
 2. Orders queue and inventory are updated for the edited order.
-3. Mail confirmation is sent to the borrower.
+3. Mail confirmation is sent to the client.
 
 
 
@@ -407,29 +383,24 @@ if the order cannot be edited due to a lack of item in stock or order has alread
 **Actors:** Manager, User, Database
 
 **Pre-conditions:** 
-1.The order to be canceled exists in the system's database.
+1. The order to be canceled exists in the system's database.
 2. manager logged into the system.
 3. the user placed the order.
 
 **Basic Flow:**
 1. The manager navigates to the orders queue and finds the user’s order.
 2. The system retrieves the details of the order from the database.
-3. The system displays the order details to the user, including items, dates, and any relevant information.
+3. The system displays the order details to the user, including products, dates, and any relevant information.
 4. The manager selects the option to cancel the order.
-5. The system prompts the manager to confirm the cancellation.
-6. The manager confirms the cancellation.
-7. The system updates the database to mark the order as canceled.
-8. The system updates inventory and order queue information.
-9. The system sends a confirmation message to the user that the order has been successfully canceled.
+5. The system updates the database to mark the order as canceled.
+6. The system updates inventory and order queue information.
+7. The system sends a confirmation mail to the user that the order has been successfully canceled.
 
 **Alternate Flows:** X
 
 **Exception Flows:**
 1. If the order does not exist in the database: The system displays an error message indicating that the order cannot be found.
-2. If there are connectivity issues or database errors during the cancellation process:
-   a. The system displays an error message indicating the issue.
-   b. The manager may be prompted to try again later or contact support for assistance.
-3. order has been successfully canceled.
+2. order has been successfully canceled.
 
 **Post Conditions:**
 1. The user’s order has successfully been canceled.
@@ -450,15 +421,15 @@ The user has initiated a payment process.
 The system is integrated with PayBox for payment processing.
 
 **Basic Flow:**
-1. The user selects the items/services they wish to purchase and proceeds to checkout.
+1. The user selects the products they wish to purchase and proceeds to checkout.
 2. The system calculates the total amount to be paid.
-3. The user scanthe PayBox QR.
+3. The user scan the PayBox QR.
 4. The system generates a payment request containing the total amount and sends it to PayBox.
 5. PayBox processes the payment request securely using the user's chosen payment method (credit/debit card, PayPal, etc.).
 6. PayBox communicates the payment status (success or failure) back to the system.
 7. The system updates the order status in the database based on the payment status received from PayBox.
 8. If the payment is successful, the system generates an invoice for the user's records.
-9. The system sends a confirmation mail to the user with details of the transaction and the purchased items/services.
+9. The system sends a confirmation mail to the user with details of the transaction and the purchased products.
 
 **Alternate Flows:** X
 
@@ -466,7 +437,7 @@ The system is integrated with PayBox for payment processing.
 1. Payment Failure:
    a. If the payment fails (e.g., insufficient funds, declined transaction), PayBox communicates the failure status to the system.
    b. The system displays an error message to the user indicating the payment failure and prompts the user to try again or use a different payment method.
-2. If the payment is successful, a mail will be sended to the client.
+2. If the payment is successful, a mail will be send to the client.
 
 **Post Conditions:**
 1. The user has successfully completed the payment process through PayBox.
@@ -477,7 +448,7 @@ The system is integrated with PayBox for payment processing.
 
 ## Use Case Name: Donate ## 
 
-**Brief Description:** This use case describes the process of a user making a donation through PayBox QR.
+**Brief Description:** This use case describes the process of a client making a donation through PayBox QR.
 
 **Actors:** Manager, User, Database, PayBox DB
 
@@ -501,10 +472,7 @@ The system is integrated with PayBox for payment processing.
 
 **Alternate Flows:** X
 
-**Exception Flows:**
-If there are connectivity issues or errors during the donation process:
-   a. The system displays an error message indicating the issue.
-   b. The user may be prompted to try again later or use an alternative donation method.
+**Exception Flows:** X
 
 **Post Conditions:**
 1. The user has successfully made a donation through PayBox QR.
