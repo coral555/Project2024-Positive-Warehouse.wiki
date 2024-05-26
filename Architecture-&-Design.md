@@ -6,7 +6,8 @@
 
 ## Detailed Architecture Diagram ## 
 
-![detailed and updated drawio](https://github.com/coral555/Project2024-Positive-Warehouse/assets/23012302/5138f9e4-33a9-4aaa-a73a-b34c0721287a)
+![detailed updated diagram drawio](https://github.com/coral555/Project2024-Positive-Warehouse/assets/23012302/aef27002-f692-47c2-9d34-ccb745bb95f8)
+
 
 
 
