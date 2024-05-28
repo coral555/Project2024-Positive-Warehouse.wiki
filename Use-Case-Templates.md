@@ -192,7 +192,7 @@ The system displays an error message indicating that the product doesn’t exist
 
 **Brief Description:** This use case describes the process of a client searching a product, including verifying the product's availability.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
 **Pre-conditions:** product has to be exists.
 
@@ -209,23 +209,23 @@ The system displays an error message indicating that the product doesn’t exist
 
 **Exception Flows:** If the selected product is not available, the system notifies the client.
 
-**Post Conditions:** User has found a product.
+**Post Conditions:** client has found a product.
 
 
 
 ## Use Case Name: View Product ## 
 
-**Brief Description:** describes the process of a client viewing details about a product in the system.
+**Brief Description:** Describes the process of a client viewing details about a product in the system.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
 **Pre-conditions:** The product exists in the system's database.
 
 **Basic Flow:**
 1. The client navigates to the product viewing page.
 2. The system retrieves the details of the product from the database.
-3. The system displays the product details to the user, including its name, description, availability, and any other relevant information.
-4. The user reviews the product details.
+3. The system displays the product details to the client, including its name, description, availability, and any other relevant information.
+4. The client reviews the product details.
 
 **Alternate Flows:** X
 
@@ -239,7 +239,7 @@ The system displays an error message indicating that the product doesn’t exist
 
 **Brief Description:** This use case describes the process of a client creating a new order to place, including providing valid data and borrowing for a maximum of two days.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
 **Pre-conditions:**
 The client has navigated to the create order section. 
@@ -263,19 +263,19 @@ The client has navigated to the create order section.
 
 **Brief Description:** This use case describes the process of a client adding a product to their order, including displaying the available quantity in stock and ensuring the product quantity is available for the selected date.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
-**Pre-conditions:** client has started creating an order.
+**Pre-conditions:** Client has started creating an order.
 
 **Basic Flow:**
-1. client views the available products for borrowing.
-2. client selects a product.
+1. Client views the available products for borrowing.
+2. Client selects a product.
 3. System displays the available information + quantity of the selected product.
-4. client specifies the amount to borrow.
+4. Client specifies the amount to borrow.
 5. System checks if the specified quantity is available for the selected date:
 6. If the specified quantity is not available for the selected date, system notifies the client.
 7. If the specified quantity is available.
-8. client adding the product to the order.
+8. Client adding the product to the order.
 
 **Alternate Flows:** X
 
@@ -284,20 +284,20 @@ Quantity Not Available for Selected Date: If the specified quantity of the produ
 Not enough Quantity from the selected product: If the specified quantity of the product is not available, the system notifies.
 
 **Post Conditions:**
-1. product is added to the order.
+Product is added to the order.
 
 
 ## Use Case Name: Remove Product From Order ## 
 
 **Brief Description:** This use case describes the process of a client removing a product from their order before confirming it.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
 **Pre-conditions:** client has started creating an order & client has products in their order.
 
 **Basic Flow:**
-1. client views his current order.
-2. client selects a product to remove and its quantity.
+1. Client views his current order.
+2. Client selects a product to remove and its quantity.
 3. System validates the product selection:
 4. If legal quantity, the flows continue.
 5. If not, the system notifies the client.
@@ -306,7 +306,7 @@ Not enough Quantity from the selected product: If the specified quantity of the 
 
 **Exception Flows:** If the client selected an illegal quantity to remove, the system notifies the client .
 
-**Post Conditions:** product is removed from the order.
+**Post Conditions:** Product is removed from the order.
 
 
 
@@ -314,13 +314,13 @@ Not enough Quantity from the selected product: If the specified quantity of the 
 
 **Brief Description:** This use case describes the process of a client placing an order from the storage site, including providing personal details.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
-**Pre-conditions:** client has started creating an order & client has products in their order.
+**Pre-conditions:** Client has started creating an order & client has products in their order.
 
 **Basic Flow:**
-1. client fills/provides personal details including name, phone number, address, mail and notes(when come to pick up the products he ordered).
-2. client confirms the order.
+1. Client fills/provides personal details including name, phone number, address, mail and notes(when come to pick up the products he ordered).
+2. Client confirms the order.
 3. System validates the order and personal details.
 4. If the product is a projector or Bidurit, the system initiates a payment of 50 shekels (each) - move to the payment page.
 5. System updates the orders queue and inventory for the specified product type and amount.
@@ -345,11 +345,11 @@ Display message when the order is placed successfully.
 
 **Brief Description:** This use case describes the process of the manager editing a client's order, including sending mail information to the client, updating the orders queue, and updating the inventory.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
 **Pre-conditions:**
 1. Manager is authenticated and logged in.
-2. client has placed an order.
+2. Client has placed an order.
 
 **Basic Flow:**
 1. Manager accesses the list of orders.
@@ -366,7 +366,7 @@ Display message when the order is placed successfully.
 **Exception Flows:** 
 Order Validation Failure: If the order cannot be edited due to invalid details or product is already taken on this date, the system notifies the manager.
 display error if order doesn’t exist.
-if the order cannot be edited due to a lack of product in stock or order has already been picked up by the client, the system notifies the manager.
+If the order cannot be edited due to a lack of product in stock or order has already been picked up by the client, the system notifies the manager.
 
 **Post Conditions:**
 1. Order is edited successfully.
@@ -378,71 +378,71 @@ if the order cannot be edited due to a lack of product in stock or order has alr
 
 ## Use Case Name: Cancel Order ## 
 
-**Brief Description:** This use case describes the process of a user canceling his order after placing it.
+**Brief Description:** This use case describes the process of a client canceling his order after placing it.
 
-**Actors:** Manager, User, Database
+**Actors:** Manager, Client, Database
 
 **Pre-conditions:** 
 1. The order to be canceled exists in the system's database.
-2. manager logged into the system.
-3. the user placed the order.
+2. Manager logged into the system.
+3. The client placed the order.
 
 **Basic Flow:**
-1. The manager navigates to the orders queue and finds the user’s order.
+1. The manager navigates to the orders queue and finds the client’s order.
 2. The system retrieves the details of the order from the database.
-3. The system displays the order details to the user, including products, dates, and any relevant information.
+3. The system displays the order details to the client, including products, dates, and any relevant information.
 4. The manager selects the option to cancel the order.
 5. The system updates the database to mark the order as canceled.
 6. The system updates inventory and order queue information.
-7. The system sends a confirmation mail to the user that the order has been successfully canceled.
+7. The system sends a confirmation mail to the client that the order has been successfully canceled.
 
 **Alternate Flows:** X
 
 **Exception Flows:**
 1. If the order does not exist in the database: The system displays an error message indicating that the order cannot be found.
-2. order has been successfully canceled.
+2. Order has been successfully canceled.
 
 **Post Conditions:**
-1. The user’s order has successfully been canceled.
+1. The client’s order has successfully been canceled.
 2. The system database reflects the canceled status of the order.
 3. Any relevant inventory or queue information is updated accordingly.
-4. The user gets an mail for canceling his order.
+4. The client gets an mail for canceling his order.
 
 
 ## Use Case Name: Payment With PayBox ## 
 
-**Brief Description:** This use case describes the process of a user making a payment through PayBox.
+**Brief Description:** This use case describes the process of a client making a payment through PayBox.
 
-**Actors:** Manager, User, Database, PayBox DB
+**Actors:** Manager, Client, Database, PayBox DB
 
 **Pre-conditions:** 
-The user added a projector/bidurit to his order.
-The user has initiated a payment process.
+The client added a projector/bidurit to his order.
+The client has initiated a payment process.
 The system is integrated with PayBox for payment processing.
 
 **Basic Flow:**
-1. The user selects the products they wish to purchase and proceeds to checkout.
+1. The client selects the products they wish to purchase and proceeds to checkout.
 2. The system calculates the total amount to be paid.
-3. The user scan the PayBox QR.
+3. The client scan the PayBox QR.
 4. The system generates a payment request containing the total amount and sends it to PayBox.
-5. PayBox processes the payment request securely using the user's chosen payment method (credit/debit card, PayPal, etc.).
+5. PayBox processes the payment request securely using the client's chosen payment method (credit/debit card, PayPal, etc.).
 6. PayBox communicates the payment status (success or failure) back to the system.
 7. The system updates the order status in the database based on the payment status received from PayBox.
-8. If the payment is successful, the system generates an invoice for the user's records.
-9. The system sends a confirmation mail to the user with details of the transaction and the purchased products.
+8. If the payment is successful, the system generates an invoice for the client's records.
+9. The system sends a confirmation mail to the client with details of the transaction and the purchased products.
 
 **Alternate Flows:** X
 
 **Exception Flows:**
 1. Payment Failure:
    a. If the payment fails (e.g., insufficient funds, declined transaction), PayBox communicates the failure status to the system.
-   b. The system displays an error message to the user indicating the payment failure and prompts the user to try again or use a different payment method.
+   b. The system displays an error message to the client indicating the payment failure and prompts the client to try again or use a different payment method.
 2. If the payment is successful, a mail will be send to the client.
 
 **Post Conditions:**
-1. The user has successfully completed the payment process through PayBox.
+1. The client has successfully completed the payment process through PayBox.
 2. The order status and payment details are updated in the system's database.
-3. If the payment is successful, the user receives a confirmation email with transaction details.
+3. If the payment is successful, the client receives a confirmation email with transaction details.
 
 
 
@@ -450,34 +450,34 @@ The system is integrated with PayBox for payment processing.
 
 **Brief Description:** This use case describes the process of a client making a donation through PayBox QR.
 
-**Actors:** Manager, User, Database, PayBox DB
+**Actors:** Manager, Client, Database, PayBox DB
 
 **Pre-conditions:**
 1. The QR code appears on the site.
-2. The user has access to the donation feature within the system.
+2. The client has access to the donation feature within the system.
 3. The system is integrated with PayBox QR for donation processing.
 
 **Basic Flow:**
-1. The user navigates to the donation section of the system.
-2. The system presents the user with options to select the donation amount or enter a custom amount.
-3. The user selects the desired donation amount or enters a custom amount.
+1. The client navigates to the donation section of the system.
+2. The system presents the client with options to select the donation amount or enter a custom amount.
+3. The client selects the desired donation amount or enters a custom amount.
 4. The system displays a PayBox QR code containing the donation information, including the amount and donation recipient.
-5. The user scans the PayBox QR code using their mobile device.
+5. The client scans the PayBox QR code using their mobile device.
 6. The PayBox app or web page opens, displaying the donation details.
-7. The user confirms the donation within the PayBox interface.
+7. The client confirms the donation within the PayBox interface.
 8. PayBox processes the donation transaction securely.
 9. The system receives confirmation of the donation transaction from PayBox.
-10. The system updates the database to record the donation, including the amount, user details, and transaction ID.
-11. The system sends a confirmation message to the user & manager acknowledging the successful donation.
+10. The system updates the database to record the donation, including the amount, client details, and transaction ID.
+11. The system sends a confirmation message to the client & manager acknowledging the successful donation.
 
 **Alternate Flows:** X
 
 **Exception Flows:** X
 
 **Post Conditions:**
-1. The user has successfully made a donation through PayBox QR.
+1. The client has successfully made a donation through PayBox QR.
 2. The system database reflects the recorded donation transaction.
-3. A confirmation message is sent to the user acknowledging the donation.
+3. A confirmation message is sent to the client acknowledging the donation.
 
 
 
