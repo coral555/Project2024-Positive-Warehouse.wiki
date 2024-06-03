@@ -52,7 +52,7 @@
       <td>Manager is logged-in</td>
       <td>1. Navigate to "View Inventory" interface</td>
       <td>No data</td>
-      <td>Inventory products are displayed with details (name, quantity, description, catagory)</td>
+      <td>Inventory products are displayed with details (name, quantity, description, catagory, image, Is_payed_product)</td>
       <td></td>
       <td></td>
     </tr>
@@ -62,7 +62,7 @@
       <td>Add new product to the system</td>
       <td>Manager is logged in</td>
       <td>1. click on "Add product" button and navigate to the add product interface<br>2. Fill in the product details<br>3. click on "Add"</td>
-      <td>Product Name: <br>Description: <br>Quantity: <br>Category: <br>Image: <br>Is_payed_product </td>
+      <td>Product Name: <br>Description: <br>Quantity: <br>Category: <br>Image: <br>Is_payed_product: </td>
       <td>Product is added to the inventory and database is updated</td>
       <td></td>
       <td></td>
@@ -72,7 +72,7 @@
       <td>6</td>
       <td>Remove product from the system</td>
       <td>Manager is logged-in</td>
-      <td>1. Navigate to "View Inventory" section<br>2. Select product to remove<br>3. Confirm removal</td>
+      <td>1. Navigate to "View Inventory" interface<br>2. Select product to remove<br>3. Confirm removal</td>
       <td>No data</td>
       <td>Product is removed from the inventory and database is updated</td>
       <td></td>
@@ -105,7 +105,7 @@
       <td>9</td>
       <td>Search product</td>
       <td>Product exists in the database</td>
-      <td>1. Navigate to search bar<br>2. Enter product name or keywords <br> click "Search"</td>
+      <td>1. Click on search bar<br>2. Enter product name or keywords <br> click on "Search" button</td>
       <td>Product Name: </td>
       <td>Product details are displayed</td>
       <td></td>
@@ -116,9 +116,9 @@
       <td>10</td>
       <td>Donate with PayBox</td>
       <td>Client has opened the website</td>
-      <td>1. Navigate to donate interface<br>2. Scan the QR code<br> 3. Redirect to paybox <br> 4. Enter amount to donate<br>5. Submit donation</td>
+      <td>1. Navigate to donate interface<br>2. Scan the paybox QR code<br> 3. Redirect to paybox <br> 4. Enter amount to donate<br>5. Submit donation</td>
       <td>Amount to donate: </td>
-      <td>Payment is processed and donation is confirmed</td>
+      <td>Payment is processed and donation is confirmed, client got a mail confirmation</td>
       <td></td>
       <td></td>
     </tr>
