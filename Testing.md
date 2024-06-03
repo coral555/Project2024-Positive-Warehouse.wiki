@@ -95,30 +95,30 @@
       <td>Create order</td>
       <td>Client has clicked on "Create order" button</td>
       <td>1. Enter borrowing date <br>2. Select products (and quantity of each) to order<br>3. Fill personal details for the order<br>4. Submit order</td>
-      <td>Borrowing Date:<br>Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
+      <td>1. Borrowing Date:<br>2. Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
       <td>Order is created and added to the orders queue</td>
       <td></td>
       <td></td>
     </tr>
     <!-- Test Case 9 -->
     <tr>
-      <td>TC09</td>
+      <td>9</td>
       <td>Search product</td>
       <td>Product exists in the database</td>
-      <td>1. Navigate to search interface<br>2. Enter product name or keywords</td>
-      <td>Product Name: Test Product</td>
+      <td>1. Navigate to search bar<br>2. Enter product name or keywords <br> click "Search"</td>
+      <td>Product Name: </td>
       <td>Product details are displayed</td>
       <td></td>
       <td></td>
     </tr>
     <!-- Test Case 10 -->
     <tr>
-      <td>TC10</td>
-      <td>Place order with PayBox payment</td>
-      <td>Client has products in the order</td>
-      <td>1. Select PayBox as payment method<br>2. Scan PayBox QR code<br>3. Confirm payment</td>
-      <td>Order Total: 50 shekels</td>
-      <td>Payment is processed and order is confirmed with inventory updated</td>
+      <td>10</td>
+      <td>Donate with PayBox</td>
+      <td>Client has opened the website</td>
+      <td>1. Navigate to donate interface<br>2. Scan the QR code<br> 3. Redirect to paybox <br> 4. Enter amount to donate<br>5. Submit donation</td>
+      <td>Amount to donate: </td>
+      <td>Payment is processed and donation is confirmed</td>
       <td></td>
       <td></td>
     </tr>
