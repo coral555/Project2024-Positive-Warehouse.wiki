@@ -50,7 +50,7 @@
       <td>4</td>
       <td>View inventory</td>
       <td>Manager is logged-in</td>
-      <td>1. Navigate to "View Inventory" section</td>
+      <td>1. Navigate to "View Inventory" interface</td>
       <td>No data</td>
       <td>Inventory products are displayed with details (name, quantity, description, catagory)</td>
       <td></td>
