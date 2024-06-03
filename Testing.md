@@ -95,7 +95,7 @@
       <td>Place order</td>
       <td>Client has created an order</td>
       <td>1. Select & add products (and quantity of each) to order<br>2. Go to checkout when finished<br>3. Fill personal details for the order<br>4. Submit order</td>
-      <td>1. Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
+      <td> Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
       <td>Order is placed and added to orders queue</td>
       <td></td>
       <td></td>
