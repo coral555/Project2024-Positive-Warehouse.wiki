@@ -95,7 +95,7 @@
       <td>Create order</td>
       <td>Client has clicked on "Create order" button</td>
       <td>1. Enter borrowing date <br>2. Select products (and quantity of each) to order<br>3. Fill personal details for the order<br>4. Submit order</td>
-      <td>Borrowing Date:<br>Client's Name:<br> Client's ID: <br> E-mail: <br>Phone number: </td>
+      <td>Borrowing Date:<br>Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
       <td>Order is created and added to the orders queue</td>
       <td></td>
       <td></td>
