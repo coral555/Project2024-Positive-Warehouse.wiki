@@ -39,7 +39,7 @@
       <td>3</td>
       <td>View orders in system</td>
       <td>Manager is logged-in</td>
-      <td>1. Navigate to "View Orders" section</td>
+      <td>1. Navigate to "View Orders" interface</td>
       <td>No data</td>
       <td>Orders are displayed in chronological order according to their placed date</td>
       <td></td>
