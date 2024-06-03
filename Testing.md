@@ -80,23 +80,23 @@
     </tr>
     <!-- Test Case 7 -->
     <tr>
-      <td>TC07</td>
-      <td>Edit product</td>
-      <td>Manager is logged in</td>
-      <td>1. Navigate to inventory management<br>2. Select product to edit<br>3. Update inventory details<br>4. Submit changes</td>
-      <td>Product Name: Test Product<br>New Quantity: 15</td>
-      <td>Product details are updated in the inventory and database is updated</td>
+      <td>7</td>
+      <td>Create order</td>
+      <td>Client has clicked on "Create order" button</td>
+      <td>1. Enter the date you want to borrow/get the items <br>2. Submit order creation</td>
+      <td>1. Borrowing Date: </td>
+      <td>Order is created and the client can start adding products to his order</td>
       <td></td>
       <td></td>
     </tr>
     <!-- Test Case 8 -->
     <tr>
       <td>8</td>
-      <td>Create order</td>
-      <td>Client has clicked on "Create order" button</td>
-      <td>1. Enter borrowing date <br>2. Select products (and quantity of each) to order<br>3. Fill personal details for the order<br>4. Submit order</td>
-      <td>1. Borrowing Date:<br>2. Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
-      <td>Order is created and added to the orders queue</td>
+      <td>Place order</td>
+      <td>Client has created an order</td>
+      <td>1. Select & add products (and quantity of each) to order<br>2. Go to checkout when finished<br>3. Fill personal details for the order<br>4. Submit order</td>
+      <td>1. Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
+      <td>Order is placed and added to orders queue</td>
       <td></td>
       <td></td>
     </tr>
