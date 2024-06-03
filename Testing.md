@@ -24,13 +24,13 @@
       <td>pass</td>
     </tr>
     <!-- Test Case 2 -->
-    <tr>
-      <td>TC02</td>
-      <td>Login with incorrect credentials</td>
-      <td>Manager has navigated to login page</td>
-      <td>1. Enter incorrect username and password<br>2. Click login button</td>
-      <td>Username: admin<br>Password: wrongpass</td>
-      <td>Error message displayed indicating incorrect username or password</td>
+   <tr>
+      <td>2</td>
+      <td>Edit product</td>
+      <td>Manager is logged in</td>
+      <td>1. Navigate to inventory management interface<br>2. Select product to edit<br>3. Update inventory details<br>4. Submit changes</td>
+      <td>Product Name: <br>New Quantity: <br>New Description: <br> New Image: <br> Is need to be paid: </td>
+      <td>Product details are updated in the inventory and database is updated</td>
       <td></td>
       <td></td>
     </tr>
@@ -105,9 +105,9 @@
       <td>9</td>
       <td>Search product</td>
       <td>Product exists in the database</td>
-      <td>1. Click on search bar<br>2. Enter product name or keywords <br> click on "Search" button</td>
+      <td>1. Click on search bar<br>2. Enter product name or keywords <br>3. click on "Search" button<br> 4. Show search results</td>
       <td>Product Name: </td>
-      <td>Product details are displayed</td>
+      <td>Display product search results</td>
       <td></td>
       <td></td>
     </tr>
