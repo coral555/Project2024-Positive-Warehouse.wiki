@@ -1,0 +1,126 @@
+<table>
+  <thead>
+    <tr>
+      <th>Test ID</th>
+      <th>Test description</th>
+      <th>Pre Condition</th>
+      <th>Test Steps</th>
+      <th>Test Data (inputs)</th>
+      <th>Expected Results</th>
+      <th>Actual results</th>
+      <th>Pass / Fail</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Test Case 1 -->
+    <tr>
+      <td>1</td>
+      <td>Login with correct details</td>
+      <td>Manager has navigated to login page</td>
+      <td>1. Enter username and password<br>2. Click login button</td>
+      <td>Username: admin<br>Password: admin123</td>
+      <td>Manager is redirected to management interface</td>
+      <td>Manager logged-in and redirected to management interface</td>
+      <td>pass</td>
+    </tr>
+    <!-- Test Case 2 -->
+    <tr>
+      <td>TC02</td>
+      <td>Login with incorrect credentials</td>
+      <td>Manager has navigated to login page</td>
+      <td>1. Enter incorrect username and password<br>2. Click login button</td>
+      <td>Username: admin<br>Password: wrongpass</td>
+      <td>Error message displayed indicating incorrect username or password</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 3 -->
+    <tr>
+      <td>3</td>
+      <td>View orders in system</td>
+      <td>Manager is logged-in</td>
+      <td>1. Navigate to "View Orders" section</td>
+      <td>No data</td>
+      <td>Orders are displayed in chronological order according to their placed date</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 4 -->
+    <tr>
+      <td>4</td>
+      <td>View inventory</td>
+      <td>Manager is logged-in</td>
+      <td>1. Navigate to "View Inventory" section</td>
+      <td>No data</td>
+      <td>Inventory products are displayed with details (name, quantity, description, catagory)</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 5 -->
+    <tr>
+      <td>5</td>
+      <td>Add new product to the system</td>
+      <td>Manager is logged in</td>
+      <td>1. click on "Add product" button and navigate to the add product interface<br>2. Fill in the product details<br>3. click on "Add"</td>
+      <td>Product Name: <br>Description: <br>Quantity: <br>Category: <br>Image: <br>Is_payed_product </td>
+      <td>Product is added to the inventory and database is updated</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 6 -->
+    <tr>
+      <td>6</td>
+      <td>Remove product from the system</td>
+      <td>Manager is logged-in</td>
+      <td>1. Navigate to "View Inventory" section<br>2. Select product to remove<br>3. Confirm removal</td>
+      <td>No data</td>
+      <td>Product is removed from the inventory and database is updated</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 7 -->
+    <tr>
+      <td>TC07</td>
+      <td>Edit product</td>
+      <td>Manager is logged in</td>
+      <td>1. Navigate to inventory management<br>2. Select product to edit<br>3. Update inventory details<br>4. Submit changes</td>
+      <td>Product Name: Test Product<br>New Quantity: 15</td>
+      <td>Product details are updated in the inventory and database is updated</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 8 -->
+    <tr>
+      <td>8</td>
+      <td>Create order</td>
+      <td>Client has clicked on "Create order" button</td>
+      <td>1. Enter borrowing date <br>2. Select products (and quantity of each) to order<br>3. Fill personal details for the order<br>4. Submit order</td>
+      <td>Borrowing Date:<br>Client's Name:<br> Client's ID: <br> E-mail: <br>Phone number: </td>
+      <td>Order is created and added to the orders queue</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 9 -->
+    <tr>
+      <td>TC09</td>
+      <td>Search product</td>
+      <td>Product exists in the database</td>
+      <td>1. Navigate to search interface<br>2. Enter product name or keywords</td>
+      <td>Product Name: Test Product</td>
+      <td>Product details are displayed</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <!-- Test Case 10 -->
+    <tr>
+      <td>TC10</td>
+      <td>Place order with PayBox payment</td>
+      <td>Client has products in the order</td>
+      <td>1. Select PayBox as payment method<br>2. Scan PayBox QR code<br>3. Confirm payment</td>
+      <td>Order Total: 50 shekels</td>
+      <td>Payment is processed and order is confirmed with inventory updated</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
