@@ -1,19 +1,66 @@
-| Risk ID | Risk                                              | Impact | Likelihood | Mitigation Strategy                                                                                                                                                                      
-| R1      | Working with an unfamiliar environment can cause development delays and reduce the product's quality | Low    | High       | Spend significant time learning the tools needed and maintain a steady pace to deliver a quality product on time.                                                                        |
-| R2      | Delay in schedule                                  | High   | High       | Schedule regular meetings twice a week to measure progress and address issues promptly.                                                                                                  |
-| R3      | The customer will be unhappy with the end product  | High   | Low        | Maintain constant communication with the customer and gather frequent feedback to ensure the product meets their expectations.                                                           |
-| R4      | Poor user experience                               | Medium | High       | Conduct user testing, collect feedback, and iterate on the design to improve user experience.                                                                                            |
-| R5      | Cross-browser compatibility issues                 | Medium | Medium     | Test the website across different browsers and apply necessary fixes to ensure compatibility.                                                                                            |
-| R6      | Unauthorized access to sensitive data              | High   | Low        | Implement strong authentication mechanisms and emphasize thorough authentication testing to secure sensitive data.                                                                       |
-| R7      | Database connectivity issues                       | High   | Medium     | Ensure robust error handling and implement retry mechanisms for database operations to minimize disruptions.                                                                              |
-| R8      | System performance issues with 50 concurrent users | High   | Medium     | Perform load testing to ensure the system can handle 50 concurrent users, and optimize code and database queries as necessary.                                                           |
-| R9      | Incomplete or invalid product data during addition | Medium | Medium     | Implement thorough validation checks for product data inputs and provide clear error messages to guide the manager in correcting errors.                                                 |
-| R10     | SMS notifications failing to send                  | High   | Low        | Integrate reliable SMS gateway services, implement retry mechanisms for sending SMS, and log failures for prompt resolution.                                                             |
-| R11     | Lack of return of borrowed products                | High   | Medium     | Implement automated reminders for product return dates and notify the manager if products are not returned on time.                                                                      |
-| R12     | Payment processing issues with PayBox              | High   | Low        | Ensure thorough testing of PayBox integration, provide clear error messages to users, and implement fallback options or customer support channels for payment issues.                    |
-| R13     | Error messages not being in Hebrew                 | Low    | Medium     | Ensure all error messages are translated and displayed in Hebrew, conduct reviews to verify correct language usage.                                                                      |
-| R14     | System downtime                                    | High   | Medium     | Implement regular maintenance schedules, use reliable hosting services, and establish a disaster recovery plan to minimize downtime.                                                     |
-| R15     | Misalignment with association's brand (colors, logo) | Low    | Low        | Ensure the website design strictly adheres to the association's brand guidelines, including colors and logo placement.                                                                   |
-| R16     | Difficulty in system maintenance                   | Medium | Medium     | Provide a detailed user manual for the manager, include documentation for developers, and offer training sessions for maintaining and updating the system.                                |
-| R17     | Scalability issues as user base grows              | Medium | Medium     | Design the system with scalability in mind, use scalable architecture patterns, and perform stress testing to anticipate and plan for increased user loads.                               |
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risk Assessment Table</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <table class="risk-table">
+        <thead>
+            <tr>
+                <th>Risk ID</th>
+                <th>Risk</th>
+                <th>Impact</th>
+                <th>Likelihood</th>
+                <th>Mitigation Strategy</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>R1</td>
+                <td>Working with an unfamiliar environment can cause development delays and reduce the product's quality</td>
+                <td>Low</td>
+                <td>High</td>
+                <td>We will spend a lot of time learning the tools needed and pick up the phase in order to deliver a good product on time</td>
+            </tr>
+            <tr>
+                <td>R2</td>
+                <td>Delay in schedule</td>
+                <td>High</td>
+                <td>High</td>
+                <td>We schedule meetings twice a week, so progress can be measured</td>
+            </tr>
+            <tr>
+                <td>R3</td>
+                <td>The customer will be unhappy with the end product</td>
+                <td>High</td>
+                <td>Low</td>
+                <td>Keep in touch with the customer and get frequent feedback</td>
+            </tr>
+            <tr>
+                <td>R4</td>
+                <td>Poor user experience</td>
+                <td>Medium</td>
+                <td>High</td>
+                <td>Conduct user testing, collect feedback, and iterate on design</td>
+            </tr>
+            <tr>
+                <td>R5</td>
+                <td>Cross-browser compatibility issues</td>
+                <td>Medium</td>
+                <td>Medium</td>
+                <td>Test the website across different browsers, apply fixes as needed</td>
+            </tr>
+            <tr>
+                <td>R6</td>
+                <td>Unauthorized access to sensitive data</td>
+                <td>High</td>
+                <td>Low</td>
+                <td>Implement strong authentication mechanisms, emphasize authentication tests</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
