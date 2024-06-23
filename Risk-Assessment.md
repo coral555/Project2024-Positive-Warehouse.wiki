@@ -63,39 +63,3 @@
     </table>
 </body>
 </html>
-
-
-body {
-    font-family: Arial, sans-serif;
-    margin: 20px;
-}
-
-.risk-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 20px 0;
-}
-
-.risk-table th, .risk-table td {
-    border: 1px solid #ddd;
-    padding: 8px;
-}
-
-.risk-table th {
-    background-color: #f2f2f2;
-    text-align: left;
-}
-
-.risk-table tr:nth-child(even) {
-    background-color: #f9f9f9;
-}
-
-.risk-table tr:hover {
-    background-color: #ddd;
-}
-
-.risk-table th, .risk-table td {
-    padding-top: 12px;
-    padding-bottom: 12px;
-    text-align: left;
-}
