@@ -76,7 +76,7 @@
       <td>No data</td>
       <td>Product is removed from the inventory and database is updated</td>
       <td></td>
-      <td></td>
+      <td>Pass</td>
     </tr>
     <!-- Test Case 7 -->
     <tr>
@@ -120,7 +120,7 @@
       <td>Amount to donate: </td>
       <td>Payment is processed and donation is confirmed, client got a mail confirmation</td>
       <td></td>
-      <td></td>
+      <td>Pass</td>
     </tr>
   </tbody>
 </table>
