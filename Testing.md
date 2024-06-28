@@ -21,7 +21,7 @@
       <td>Username: admin<br>Password: admin123</td>
       <td>Manager is redirected to management interface</td>
       <td>Manager logged-in and redirected to management interface</td>
-      <td>pass</td>
+      <td>Pass</td>
     </tr>
     <!-- Test Case 2 -->
    <tr>
@@ -65,7 +65,7 @@
       <td>Product Name: <br>Description: <br>Quantity: <br>Category: <br>Image: <br>Is_payed_product: </td>
       <td>Product is added to the inventory and database is updated</td>
       <td></td>
-      <td></td>
+      <td>Pass</td>
     </tr>
     <!-- Test Case 6 -->
     <tr>
