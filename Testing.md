@@ -32,7 +32,7 @@
       <td>Product Name: <br>New Quantity: <br>New Description: <br> New Image: <br> Is need to be paid: </td>
       <td>Product details are updated in the inventory and database is updated</td>
       <td></td>
-      <td></td>
+      <td>Pass </td>
     </tr>
     <!-- Test Case 3 -->
     <tr>
@@ -43,7 +43,7 @@
       <td>No data</td>
       <td>Orders are displayed in chronological order according to their placed date</td>
       <td></td>
-      <td></td>
+      <td>Pass </td>
     </tr>
     <!-- Test Case 4 -->
     <tr>
@@ -54,7 +54,7 @@
       <td>No data</td>
       <td>Inventory products are displayed with details (name, quantity, description, catagory, image, Is_payed_product)</td>
       <td></td>
-      <td></td>
+      <td>Pass </td>
     </tr>
     <!-- Test Case 5 -->
     <tr>
@@ -87,7 +87,7 @@
       <td>1. Borrowing Date: </td>
       <td>Order is created and the client can start adding products to his order</td>
       <td></td>
-      <td></td>
+      <td>Pass </td>
     </tr>
     <!-- Test Case 8 -->
     <tr>
@@ -98,7 +98,7 @@
       <td> Client's Name:<br> Client's address: <br> E-mail: <br>Phone number: <br> Notes: </td>
       <td>Order is placed and added to orders queue</td>
       <td></td>
-      <td></td>
+      <td>Pass </td>
     </tr>
     <!-- Test Case 9 -->
     <tr>
@@ -109,7 +109,7 @@
       <td>Product Name: </td>
       <td>Display product search results</td>
       <td></td>
-      <td></td>
+      <td>Pass </td>
     </tr>
     <!-- Test Case 10 -->
     <tr>
